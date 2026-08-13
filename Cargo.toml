@@ -1,0 +1,17 @@
+[package]
+name = "bendian-cli"
+version = "0.1.0"
+edition = "2021"
+authors = ["yteterina"]
+description = "Convert integer hex values between big-endian and little-endian byte order."
+license = "MIT"
+
+[lib]
+name = "bendian"
+path = "src/lib.rs"
+
+[[bin]]
+name = "bendian"
+path = "src/main.rs"
+
+[dependencies]
